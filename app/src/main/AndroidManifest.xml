@@ -13,6 +13,8 @@
     <application
         android:allowBackup="false"
         android:label="AURAVYN"
+        android:icon="@drawable/ic_auravyn_logo"
+        android:roundIcon="@drawable/ic_auravyn_logo"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.NoActionBar">
 
